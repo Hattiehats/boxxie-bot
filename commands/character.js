@@ -5,7 +5,7 @@ import { Character, Item } from '../utility/classes.js';
 import { fuzzyMatchOCNames } from '../utility/utils.js';
 
 // All changeable fields: profile info + stats
-const STAT_FIELDS = ['str', 'dex', 'int', 'cha', 'dur', 'res', 'mve', 'rgd', 'lck'];
+const STAT_FIELDS = ['str', 'dex', 'int', 'cha', 'dur', 'res', 'mve', 'rgd', 'mle', 'lck'];
 const PROFILE_FIELDS = ['aka', 'age', 'gender', 'pronouns', 'height', 'birthday', 'image'];
 const ALL_FIELDS = [...PROFILE_FIELDS, ...STAT_FIELDS];
 
